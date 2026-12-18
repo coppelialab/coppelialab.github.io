@@ -1,7 +1,7 @@
 title: Coppélia Lab
 description: Coppélia Lab at Texas Tech University studies human–machine communication, human perceptions of artificial intelligence,
   human–robot interaction, trust, persuasion, and AI in healthcare.
-url: https://coppelialab.github.io
+url: https://coppelialab.org
 baseurl: ''
 markdown: kramdown
 exclude:
