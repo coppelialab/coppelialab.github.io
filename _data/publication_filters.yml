@@ -1,0 +1,10 @@
+- id: all
+  label: All
+- id: presentation
+  label: Presentations
+- id: journal
+  label: Journal Articles
+- id: proceedings
+  label: Proceedings
+- id: chapter
+  label: Book Chapters

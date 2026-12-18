@@ -1,0 +1,295 @@
+- id: pub-delegation
+  type: presentation
+  year: '2027'
+  category: Conference presentation
+  title: 'Capable but not comfortable: Perceived AI capability, concern, and willingness to delegate consequential
+    decisions'
+  citation: Lee, S. A., & Jalalian Ebrahimi, M. (2027, February). 97th Annual Convention of the Western States Communication
+    Association, Los Angeles, CA, United States.
+  sort_date: '2027-02-02'
+  summary: This research examines how perceived AI capability and AI-related concerns relate to willingness to delegate
+    consequential decisions, distinguishing judgments of competence from the transfer of decision-making authority.
+  status: Accepted for presentation
+- id: pub-surveillance
+  type: presentation
+  year: '2027'
+  category: Conference presentation
+  title: 'Visible robots, invisible systems: Human responses to security and surveillance robots'
+  citation: Jalalian Ebrahimi, M., & Lee, S. A. (2027, February). 97th Annual Convention of the Western States Communication
+    Association, Los Angeles, CA, United States.
+  sort_date: '2027-02-01'
+  summary: This research explores how people interpret robotic surveillance, distinguish apparent machine agency
+    from institutional responsibility, and make sense of cooperation and acceptance.
+  status: Accepted for presentation
+  award: Top Paper Award · Communication Theory and Research Interest Group
+- id: pub-llm-chapter
+  type: chapter
+  year: Forthcoming
+  category: Book chapter
+  title: Large language models and the future of communication scholarship
+  citation: 'Lee, S. A., Kolev, S., & Tanni, A. (forthcoming). In S. Nah & J. McNealy (Eds.), *Communication studies
+    at crossroads: A multidisciplinary approach.* Edward Elgar Publishing.'
+  sort_date: '2026-12-18'
+  summary: Large language models challenge conventional distinctions between communication channels and communicative
+    actors. This chapter considers how human agency, judgment, and accountability figure in communication practice
+    and scholarship.
+  status: Forthcoming
+- id: pub-ncajob
+  type: presentation
+  year: '2026'
+  category: Conference presentation
+  title: Ten years of rising fear of AI-driven job displacement in the United States
+  citation: Lee, S. A., & Jalalian Ebrahimi, M. (2026, November). 112th Annual Convention of the National Communication
+    Association, New Orleans, LA, United States.
+  sort_date: '2026-11-02'
+  summary: Fear of AI-driven job displacement among Americans increased from 16.6% in 2016 to 49.2% in 2025. The
+    findings highlight growing public anxiety surrounding automation and its relationship with broader perceptions
+    of economic insecurity.
+- id: pub-multiplexity
+  type: presentation
+  year: '2026'
+  category: Conference presentation
+  title: 'Media multiplexity in later life: Sixteen years of communication patterns, relationship quality, and loneliness
+    in the Health and Retirement Study'
+  citation: Jalalian Ebrahimi, M., Lee, S. A., & Rezvani Shakib, M. (2026, November). 112th Annual Convention of
+    the National Communication Association, New Orleans, LA, United States.
+  sort_date: '2026-11-01'
+  summary: This study examines how older adults combine digital, telephone, and face-to-face communication, and
+    how these patterns relate to relationship quality and loneliness.
+  award: Top Four Paper Award · Communication and Aging Division
+- id: pub-healthrobots
+  type: presentation
+  year: '2026'
+  category: Conference presentation
+  title: 'Beyond acceptance and resistance: Mapping public responses to healthcare robots'
+  citation: Lee, S. A., Yi, E., & Jalalian Ebrahimi, M. (2026, August). 35th IEEE International Conference on Robot
+    and Human Interactive Communication (RO-MAN 2026), Kitakyushu, Japan.
+  sort_date: '2026-08-02'
+  summary: People distinguish between healthcare robots that complement human care and those perceived as substitutes
+    for human judgment, empathy, and responsibility. Public responses extend beyond a simple dichotomy of acceptance
+    and resistance.
+- id: pub-ambivalent
+  type: presentation
+  year: '2026'
+  category: Conference presentation
+  title: Multidimensional anthropomorphic tendencies and ambivalent responses to social robots
+  citation: Hasib, M., & Lee, S. A. (2026, August). 35th IEEE International Conference on Robot and Human Interactive
+    Communication (RO-MAN 2026), Kitakyushu, Japan.
+  sort_date: '2026-08-01'
+  summary: Different forms of anthropomorphism can produce conflicting evaluations of social robots, challenging
+    the assumption that attributing humanlike qualities uniformly promotes acceptance.
+- id: pub-llm
+  authors:
+    - "Lee, S. A."
+  type: journal
+  year: '2026'
+  category: Journal article
+  title: Mitigating physician communication overload and enhancing patient–provider communication with large language
+    models
+  citation: Lee, S. A. (2026). *Review of Communication, 26*(4), 276–291.
+  url: https://doi.org/10.1080/15358593.2026.2690374
+  link_label: Read article
+  doi: 10.1080/15358593.2026.2690374
+  sort_date: '2026-07-15'
+  summary: Large language models offer opportunities to alleviate physician communication overload through message
+    summarization, inbox prioritization, routine responses, and patient education. Their successful integration
+    into healthcare depends on accuracy, transparency, workflow compatibility, and human oversight.
+- id: pub-journalism
+  authors:
+    - "Jalalian Ebrahimi, M."
+  type: journal
+  year: '2026'
+  category: Journal article
+  title: 'Balancing automation and accuracy: A comparative analysis of AI integration in news production'
+  citation: Jalalian Ebrahimi, M. (2026). *Journalism Practice.* Advance online publication.
+  url: https://doi.org/10.1080/17512786.2026.2665201
+  link_label: Read open-access article
+  doi: 10.1080/17512786.2026.2665201
+  sort_date: '2026-04-28'
+  summary: The BBC emphasized human oversight, Reuters prioritized speed and scale, and The Guardian sought to protect
+    editorial autonomy. AI adoption reflects each newsroom’s institutional priorities rather than a single universal
+    model of technological integration.
+- id: pub-job
+  authors:
+    - "Jalalian Ebrahimi, M."
+    - "Lee, S. A."
+  type: proceedings
+  year: '2026'
+  category: Conference proceedings
+  title: A 10-year trend in fear of AI-driven job displacement in the United States
+  citation: Jalalian Ebrahimi, M., & Lee, S. A. (2026). *Extended Abstracts of the 2026 CHI Conference on Human
+    Factors in Computing Systems.* ACM.
+  url: https://doi.org/10.1145/3772363.3798686
+  link_label: Read paper
+  doi: 10.1145/3772363.3798686
+  sort_date: '2026-04-01'
+  summary: Fear of AI-driven job displacement among Americans increased from 16.6% in 2016 to 49.2% in 2025, with
+    the sharpest increase occurring between 2023 and 2024. These findings highlight the growing public anxiety surrounding
+    AI-driven automation.
+- id: pub-authorship
+  type: presentation
+  year: '2026'
+  category: Conference presentation
+  title: 'How AI refines authorship: Evidence from text and content analysis'
+  citation: Lee, S. A., Yuan, Y., Ji, Y., & Peng, Z. (2026, March). 6th Annual AI in Management (AIM) Conference,
+    Los Angeles, CA, United States.
+  sort_date: '2026-03-01'
+  summary: This study examines how human authorship and collaboration with AI shape narrative content, emotional
+    expression, and creative evaluations.
+- id: pub-medical
+  type: presentation
+  year: '2025'
+  category: Conference presentation
+  title: 'Communication under pressure: Comparing human–AI and human–human teams in simulated medical emergencies'
+  citation: Lee, S. A., Alfonsin, B., Ji, Y., & Son, C. (2025, November). 111th Annual Convention of the National
+    Communication Association, Aurora, CO, United States.
+  sort_date: '2025-11-02'
+  summary: Human–AI teams relied more heavily on explicit situation reports, clarification, and corrections, whereas
+    human–human teams used brief confirmations and shared contextual understanding. These differences highlight
+    the importance of designing AI teammates around human communication and coordination processes.
+- id: pub-ai-journalism
+  type: presentation
+  year: '2025'
+  category: Conference presentation
+  title: An actor-network perspective on AI journalism
+  citation: Besman, A., & Lee, S. A. (2025, November). 111th Annual Convention of the National Communication Association,
+    Aurora, CO, United States.
+  sort_date: '2025-11-01'
+  summary: Drawing on Actor-Network Theory, this paper conceptualizes AI as an active participant in journalism
+    rather than a passive production tool. It examines how AI redistributes editorial authority and reshapes journalistic
+    practices, raising questions about transparency, professional autonomy, and public trust.
+- id: pub-health-claims
+  type: presentation
+  year: '2025'
+  category: Conference presentation
+  title: Detecting exaggerated health-related claims in press releases using large language models
+  citation: Lee, S. A., Jitkajornwanich, K., & Prompol, K. (2025, June). 75th Annual Conference of the International
+    Communication Association, Denver, CO, United States.
+  sort_date: '2025-06-02'
+  summary: Language models offer a scalable approach to identifying exaggerated health claims in scientific press
+    releases. The study compares approaches for distinguishing correlational from causal claims.
+- id: pub-ai-anger
+  type: presentation
+  year: '2025'
+  category: Conference presentation
+  title: 'Disruptive machines, destructive reactions: Anxiety, anger, and aggression toward robots'
+  citation: Lee, S. A. (2025, June). 75th Annual Conference of the International Communication Association, Human-Machine
+    Communication Preconference, Denver, CO, United States.
+  sort_date: '2025-06-01'
+  summary: This study examines how anxiety over job displacement, anger, and aggression toward robots are related,
+    connecting social responses to intelligent machines with wider concerns about automation.
+- id: pub-vehicles
+  authors:
+    - "Lee, S. A."
+    - "Cho, S."
+  type: proceedings
+  year: '2024'
+  category: Conference proceedings
+  title: Interplay of gender and anthropomorphism in shaping perceptions of autonomous vehicles
+  citation: Lee, S. A., & Cho, S. (2024). *Adjunct Proceedings of the 16th International ACM Conference on Automotive
+    User Interfaces and Interactive Vehicular Applications.* ACM.
+  url: https://dl.acm.org/doi/abs/10.1145/3641308.3685030
+  link_label: Read paper
+  doi: 10.1145/3641308.3685030
+  sort_date: '2024-09-01'
+  summary: The relationship between anthropomorphism and evaluations of autonomous vehicles varies by gender, challenging
+    the assumption that attributing humanlike qualities to technology universally enhances acceptance.
+- id: pub-trust-model
+  authors:
+    - "Lee, S. A."
+    - "Liang, Y."
+  type: chapter
+  year: '2019'
+  category: Book chapter
+  title: A communication model of human–robot trust development for inclusive education
+  citation: 'Lee, S. A., & Liang, Y. (2019). In J. Knox, Y. Wang, & M. S. Gallagher (Eds.), *Artificial intelligence
+    and inclusive education: Speculative futures and emerging practices* (pp. 101–115). Springer Nature.'
+  url: https://doi.org/10.1007/978-981-13-8161-4_6
+  link_label: Read publication
+  doi: 10.1007/978-981-13-8161-4_6
+  sort_date: '2019-06-01'
+  summary: Human–robot trust is not a static response to technological performance but a communication-driven process
+    that begins before the first encounter and evolves through interaction. This chapter proposes a developmental
+    model emphasizing expectation formation, multidimensional trustworthiness, and trust calibration across different
+    stages of human–robot relationships.
+- id: pub-foot
+  authors:
+    - "Lee, S. A."
+    - "Liang, Y."
+  type: journal
+  year: '2019'
+  category: Journal article
+  title: 'Robotic foot-in-the-door: Using sequential-request persuasive strategies in human–robot interaction'
+  citation: Lee, S. A., & Liang, Y. (2019). *Computers in Human Behavior, 90*, 351–356.
+  url: https://doi.org/10.1016/j.chb.2018.08.026
+  link_label: Read article
+  doi: 10.1016/j.chb.2018.08.026
+  sort_date: '2019-01-01'
+  summary: Agreeing to a small request from a robot increased compliance with a subsequent, larger request. The
+    findings suggest that established principles of interpersonal persuasion can extend to interactions with artificial
+    communicators.
+- id: pub-persuasive-chapter
+  authors:
+    - "Lee, S. A."
+    - "Liang, Y."
+  type: chapter
+  year: '2018'
+  category: Book chapter
+  title: Theorizing verbally persuasive robots
+  citation: 'Lee, S. A., & Liang, Y. (2018). In A. L. Guzman (Ed.), *Human-machine communication: Rethinking communication,
+    technology, and ourselves* (pp. 119–143). Peter Lang. ISBN 978-1433142505.'
+  sort_date: '2018-01-01'
+  summary: Successful human–robot collaboration requires robots to function as active communicators rather than
+    passive recipients of human commands. This chapter proposes a transactional model of human–robot communication
+    and synthesizes evidence on how verbal persuasion strategies grounded in human social norms extend to interactions
+    with robots.
+- id: pub-fear
+  authors:
+    - "Liang, Y."
+    - "Lee, S. A."
+  type: journal
+  year: '2017'
+  category: Journal article
+  title: 'Fear of autonomous robots and artificial intelligence: Evidence from national representative data with
+    probability sampling'
+  citation: Liang, Y., & Lee, S. A. (2017). *International Journal of Social Robotics, 9*, 379–384.
+  url: https://doi.org/10.1007/s12369-017-0401-3
+  link_label: Read publication
+  doi: 10.1007/s12369-017-0401-3
+  sort_date: '2017-06-01'
+  summary: Approximately one in four Americans reported heightened fear of autonomous robots and artificial intelligence.
+    These fears were associated with demographic inequalities and broader anxieties about loneliness and job security,
+    highlighting the social dimensions of technological fear.
+- id: pub-trust
+  authors:
+    - "Liang, Y."
+    - "Lee, S. A."
+  type: journal
+  year: '2016'
+  category: Journal article
+  title: 'Advancing the strategic messages affecting robot trust effect: The dynamic of user- and robot-generated
+    content on human–robot trust and interaction outcomes'
+  citation: Liang, Y., & Lee, S. A. (2016). *Cyberpsychology, Behavior, and Social Networking, 19*(9), 538–544.
+  url: https://doi.org/10.1089/cyber.2016.0199
+  link_label: Read article
+  doi: 10.1089/cyber.2016.0199
+  sort_date: '2016-09-01'
+  summary: Exposure to messages from other users before interacting with robots strengthened the association between
+    trust and positive interaction outcomes. Robot-generated messages did not exhibit the same pattern, suggesting
+    that the source of information matters in human–robot trust development.
+- id: pub-reciprocity
+  authors:
+    - "Lee, S. A."
+    - "Liang, Y."
+  type: journal
+  year: '2016'
+  category: Journal article
+  title: The role of reciprocity in verbally persuasive robots
+  citation: Lee, S. A., & Liang, Y. (2016). *Cyberpsychology, Behavior, and Social Networking, 19*(8), 524–527.
+  url: https://doi.org/10.1089/cyber.2016.0124
+  link_label: Read article
+  doi: 10.1089/cyber.2016.0124
+  sort_date: '2016-08-01'
+  summary: Participants who received help from a robot teammate during a game were more likely to comply with its
+    subsequent request. The findings suggest that reciprocity, a fundamental norm of human social interaction, can
+    extend to artificial communicators.

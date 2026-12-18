@@ -1,0 +1,9 @@
+<section class="section" id="publications"><div class="shell publications"><div><h2>Publications</h2></div><div>
+<div class="tabs" role="group" aria-label="Filter publications">
+{% for filter in site.data.publication_filters %}
+<button type="button" data-filter="{{ filter.id }}" aria-pressed="{% if filter.id == 'all' %}true{% else %}false{% endif %}">{{ filter.label | escape }}</button>
+{% endfor %}
+</div><p id="publication-count" class="subheading" aria-live="polite">{{ site.data.publications.size }} works</p>
+{% assign publications = site.data.publications | sort: "sort_date" | reverse %}
+{% for pub in publications %}{% include publication.html pub=pub %}{% endfor %}
+</div></div></section>

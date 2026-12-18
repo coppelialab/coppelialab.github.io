@@ -1,0 +1,26 @@
+- name: S. Austin Lee, Ph.D.
+  role: Lab Director
+  description: Assistant Professor
+  image: assets/austin-lee.webp
+  url: https://www.depts.ttu.edu/comc/faculty/faculty/alee.php
+  link_label: Texas Tech faculty profile
+- name: Milad Jalalian Ebrahimi
+  role: Lab Manager
+  description: Master’s Student
+  image: assets/milad-jalalian-ebrahimi.jpeg
+- name: Sava Kolev
+  role: Lab Member
+  description: Ph.D. Candidate
+  image: assets/sava-kolev.webp
+- name: Anika Tanni
+  role: Lab Member
+  description: Ph.D. Student
+  image: assets/anika-tanni.webp
+- name: Mir Hasib
+  role: Lab Member
+  description: Ph.D. Student, University of Alabama
+  image: assets/mir-hasib.webp
+- name: Ben Alfonsin, Ph.D.
+  role: Lab Alumnus
+  description: Technical Writer & UX Researcher
+  image: assets/ben-alfonsin.webp

@@ -1,0 +1,20 @@
+{% assign canonical_url = '/' | absolute_url %}
+{% assign social_image = site.data.home.image | absolute_url %}
+<title>{{ site.seo_title | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="canonical" href="{{ canonical_url | escape }}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ site.seo_title | escape }}">
+<meta property="og:description" content="{{ site.description | escape }}">
+<meta property="og:url" content="{{ canonical_url | escape }}">
+<meta property="og:locale" content="{{ site.locale | escape }}">
+<meta property="og:image" content="{{ social_image | escape }}">
+<meta property="og:image:alt" content="{{ site.data.home.image_alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ site.seo_title | escape }}">
+<meta name="twitter:description" content="{{ site.description | escape }}">
+<meta name="twitter:image" content="{{ social_image | escape }}">
+<meta name="twitter:image:alt" content="{{ site.data.home.image_alt | escape }}">
+{% include structured-data.html %}

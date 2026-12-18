@@ -1,0 +1,5 @@
+<section class="section" id="people"><div class="shell"><h2 class="standalone-heading">People</h2><div class="people-grid">
+{% for person in site.data.people %}
+<article class="person">{% if person.image %}<img class="portrait" src="{{ person.image | relative_url }}" alt="Portrait of {{ person.name | escape }}" loading="lazy" width="88" height="110">{% endif %}<div><p class="role">{{ person.role | escape }}</p><h3>{{ person.name | escape }}</h3><p>{{ person.description | escape }}</p>{% if person.url %}<a href="{{ person.url | escape }}">{{ person.link_label | escape }}</a>{% endif %}</div></article>
+{% endfor %}
+</div></div></section>

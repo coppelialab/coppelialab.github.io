@@ -1,0 +1,7 @@
+{% assign pub = include.pub %}
+<article id="{{ pub.id | escape }}" class="pub" data-type="{{ pub.type | escape }}"><div class="year">{{ pub.year | escape }}</div><div><span class="category">{{ pub.category | escape }}</span><h3>{{ pub.title | escape }}</h3><div class="citation">{{ pub.citation | markdownify }}</div>
+{% if pub.summary %}<p class="pub-summary">{{ pub.summary | escape }}</p>{% endif %}
+{% if pub.status and pub.status != 'Forthcoming' %}<p class="status-note">{{ pub.status | escape }}</p>{% endif %}
+{% if pub.award %}<p class="award-note">{{ pub.award | escape }}</p>{% endif %}
+{% if pub.url %}<a href="{{ pub.url | escape }}">{{ pub.link_label | default: "Read publication" | escape }}</a>{% elsif pub.doi %}<a href="https://doi.org/{{ pub.doi | escape }}">Read publication</a>{% endif %}
+</div></article>
