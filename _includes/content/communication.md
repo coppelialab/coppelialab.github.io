@@ -14,6 +14,6 @@ Effective collaboration requires more than technical competence. It also depends
 
 #### Persuasion and social influence
 
-People often extend the rules of human social interaction to machines, even when the assumptions underlying those rules may not apply. Our experiments with social robots examine how principles of interpersonal persuasion, such as reciprocity and commitment, influence human responses to machines. These studies explore the extent to which people overapply social rules to artificial agents and what this reveals about the mechanisms of human social behavior.
+People often extend the rules of human social interaction to machines, even when the assumptions underlying those rules may not apply. Our experiments with computer agents and social robots examine how principles of interpersonal persuasion, such as reciprocity and commitment, influence human responses to machines. These studies explore the extent to which people overapply social rules to artificial agents and what this reveals about the mechanisms of human social behavior.
 
-<p class="related"><a href="https://doi.org/10.1016/j.chb.2018.08.026">Robotic foot-in-the-door (2019)</a> · <a href="https://doi.org/10.1089/cyber.2016.0124">Reciprocity in persuasive robots (2016)</a></p>
+<p class="related"><a href="https://doi.org/10.1016/j.chb.2018.08.026">Robotic foot-in-the-door (2019)</a> · <a href="https://doi.org/10.1089/cyber.2016.0124">Reciprocity in persuasive robots (2016)</a> · <a href="#pub-computer-reciprocity">Computer–human reciprocity (2015)</a> · <a href="#pub-mindlessness">Mindlessness and compliance (2013)</a></p>
