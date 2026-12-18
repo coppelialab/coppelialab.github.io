@@ -293,3 +293,36 @@
   summary: Participants who received help from a robot teammate during a game were more likely to comply with its
     subsequent request. The findings suggest that reciprocity, a fundamental norm of human social interaction, can
     extend to artificial communicators.
+- id: pub-computer-reciprocity
+  authors:
+    - "Lee, S. A."
+    - "Liang, Y."
+  type: journal
+  year: '2015'
+  category: Journal article
+  title: 'Reciprocity in computer–human interaction: Source-based, norm-based, and affect-based explanations'
+  citation: Lee, S. A., & Liang, Y. (2015). *Cyberpsychology, Behavior, and Social Networking, 18*(4), 234–240.
+  url: https://doi.org/10.1089/cyber.2014.0458
+  link_label: Read article
+  doi: 10.1089/cyber.2014.0458
+  sort_date: '2015-04-01'
+  summary: People reciprocated favors from computer agents even when their perceptions of the agents’ competence
+    and warmth did not predict compliance. The findings suggest that social norms can influence human behavior
+    toward machines independently of how people evaluate them.
+- id: pub-mindlessness
+  authors:
+    - "Liang, Y."
+    - "Lee, S. A."
+    - "Jang, J. W."
+  type: journal
+  year: '2013'
+  category: Journal article
+  title: Mindlessness and gaining compliance in computer–human interaction
+  citation: Liang, Y., Lee, S. A., & Jang, J. W. (2013). *Computers in Human Behavior, 29*(4), 1572–1579.
+  url: https://doi.org/10.1016/j.chb.2013.01.009
+  link_label: Read article
+  doi: 10.1016/j.chb.2013.01.009
+  sort_date: '2013-07-01'
+  summary: People’s tendency to comply with computer-generated requests was better explained by their motivation
+    to scrutinize the requests than by limitations in cognitive resources. The findings suggest that mindless
+    social responses to machines depend on how consequential an interaction is perceived to be.
