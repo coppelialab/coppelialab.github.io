@@ -76,4 +76,4 @@ h2{letter-spacing:-.035em}h3{letter-spacing:-.025em}
 @media(max-width:350px){.hero h1{font-size:2.65rem}.shell{padding-left:16px;padding-right:16px}}
 
 .wordmark{display:inline-flex;align-items:center;gap:8px}
-.brand-symbol{width:32px;height:32px;flex-shrink:0}
+.brand-symbol{width:32px;height:32px;flex-shrink:0;transform:translateY(1px)}
