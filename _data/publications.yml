@@ -136,6 +136,18 @@
   sort_date: '2026-03-01'
   summary: This study examines how human authorship and collaboration with AI shape narrative content, emotional
     expression, and creative evaluations.
+- id: pub-fake-news
+  type: presentation
+  year: '2025'
+  category: Conference presentation
+  title: 'Small language models for fake news detection: A green AI approach'
+  citation: Jitkajornwanich, K., Lee, S. A., & Prompol, K. (2025, December).
+    Computation + Journalism Symposium 2025, Coral Gables, FL, United States.
+  sort_date: '2025-12-01'
+  summary: Can smaller AI models detect fake news without the computational
+    demands of large language models? This research examines the potential
+    of lightweight transformer models such as DistilBERT to make automated
+    misinformation detection more accessible, scalable, and computationally efficient.
 - id: pub-medical
   type: presentation
   year: '2025'
@@ -166,8 +178,9 @@
   citation: Lee, S. A., Jitkajornwanich, K., & Prompol, K. (2025, June). 75th Annual Conference of the International
     Communication Association, Denver, CO, United States.
   sort_date: '2025-06-02'
-  summary: Language models offer a scalable approach to identifying exaggerated health claims in scientific press
-    releases. The study compares approaches for distinguishing correlational from causal claims.
+  summary: Health research findings are often exaggerated when associations are presented as causal relationships. 
+    By comparing GPT-based and fine-tuned BERT-based approaches, this research explores how AI can flag misleading
+    causal claims before they reach the public, supporting more accurate health and science communication.
 - id: pub-ai-anger
   type: presentation
   year: '2025'
