@@ -74,3 +74,6 @@ h2{letter-spacing:-.035em}h3{letter-spacing:-.025em}
 .pub .award-note,.pub .status-note{color:var(--accent);font-size:.82rem;margin-top:6px}.pub .citation p{margin:0}.tabs{align-items:center}.tabs button{white-space:normal}.pub>div{min-width:0}.pub h3{overflow-wrap:break-word}.year{font-variant-numeric:tabular-nums}.pub:target{border-top-color:var(--accent)}
 @media(max-width:900px) and (min-width:791px){.nav{gap:14px}.navigation{gap:10px}.navigation a{font-size:.72rem}}
 @media(max-width:350px){.hero h1{font-size:2.65rem}.shell{padding-left:16px;padding-right:16px}}
+
+.wordmark{display:inline-flex;align-items:center;gap:8px}
+.brand-symbol{width:32px;height:32px;flex-shrink:0}
