@@ -1,3 +1,14 @@
+- id: pub-ai-representation
+  type: presentation
+  year: '2027'
+  category: Conference presentation
+  title: 'Perceived representation in AI development and public confidence in companies and government'
+  citation: Lee, S. A., Jalalian Ebrahimi, M., & Yuan, Y. (2027, March). 7th Annual Artificial Intelligence
+    in Management (AIM) Conference, Los Angeles, CA, United States.
+  sort_date: '2027-03-19'
+  summary: This research examines how perceived representation of people's perspectives in AI development relates to
+    public confidence in companies and government, highlighting the role of perceived inclusiveness in AI governance.
+  status: Accepted for presentation
 - id: pub-delegation
   type: presentation
   year: '2027'
